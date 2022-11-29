@@ -6,13 +6,13 @@ Email:
 		[fduterte@horizon.csueastbay.edu](mailto:fduterte@horizon.csueastbay.edu)   
  
 # Section 1 Execution Instructions:  
-Instructions for me to download and run your code. YOU NEED to show me screen shots of you doing this from your uploaded blackboard code.....this forces you to make sure that I can run your code. You MUST have the following screenshots AND give description on what to do: screenshot 1.1 = screen shot of your files uploaded to Project 1 turn in folder on blackboard  
-### Section 1  
-![](screenshot4.png)  
+  
+![screenshot4](https://user-images.githubusercontent.com/32559066/204461179-1d889cc8-668d-4711-a8ae-3b99881b884c.png)  
 
-screenshot 1.1 = screen shot of your files uploaded to Project 1 turn in folder on blackboard  
+**Screenshot 1.1 = screen shot of your files uploaded to Project 1 turn in folder on blackboard**
 
-Download source code from Canvas  or go to Github repository `https://github.com/kevinawei/Stroke_Detection_App`  
+Download source code from Canvas
+  or go to Github repository `https://github.com/kevinawei/Stroke_Detection_App`  
 
 Open Android Studio. From the Welcome screen, select Open an existing Android Studio project.  
 
@@ -21,3 +21,5 @@ From the Open File or Project window that appears, navigate to and select the te
 If it asks you to do a Gradle Sync, click OK.  
 
 With your Android device connected to your computer and developer mode enabled, click on the green Run arrow in Android Studio.  
+
+![screenshot5](https://user-images.githubusercontent.com/32559066/204461084-e50e2342-b6ae-4d30-b622-7ca7603ce88a.png)
