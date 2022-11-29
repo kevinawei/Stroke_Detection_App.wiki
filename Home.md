@@ -58,7 +58,8 @@ section 3.2: use-step 1    you need to discuss your results….discuss the steps
 
 From testing the app on various stroke patient images, the results are fairly accurate. The model has a difficult time ever detecting any abnormalities in patients’ jaws, but this was to be expected as there were not many examples in our training data that included extremely asymmetrical jaw shape. The model also had a difficult time sometimes with detecting StrokeEyes in patients wearing glasses, although sometimes it seemed to be fine (this could be another issue with the variety of the training data provided). Overall the model was very good at detecting eyes and mouth as separate and rarely had any cases with misplaced bounding boxes. There are however many false positives and the model will detect normal looking eyes and mouth as StrokeEyes and Mouth occasionally.  
 
-
+# Section 5 Youtube Link:
+https://www.youtube.com/watch?v=cFTPK8GRpsU  
 
 
 
