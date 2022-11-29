@@ -37,5 +37,32 @@ Show advanced settings
 Set Camera Front to Webcam0 and Camera Back to Webcam0  
 Simply run the application with the above device configuration   
 
+# Section 2 Code Description
+The application code is mostly repurposed from an existing tflite object detection demo which can be found here: https://www.tensorflow.org/lite/examples/object_detection/overview  
+
+Small adjustments were made to accommodate our model such as changing the UI and removing other included models which were automatically downloaded on build.  
+
+# Section 3 Testing:
+section 3.1: starting application  
+![screenshot8](https://user-images.githubusercontent.com/32559066/204580493-c669eaaf-c8b5-4f3c-af9a-7f27be8bd63a.png)  
+**screenshot 3.1a= showing icon and resulting starting GUI.**  
+
+![screenshot9](https://user-images.githubusercontent.com/32559066/204580733-62ac6075-ece7-4081-95e9-34bc5214b3e7.png)  
+**screenshot 3.1b= the image being viewed in your application that was just loaded.**  
+
+section 3.2: use-step 1    you need to discuss your results….discuss the steps involved in using the Android application including how the image or images are taken using the Android camera and the results.  
+
+![Picture7](https://user-images.githubusercontent.com/32559066/204581644-0e1220d6-e6d1-439b-822b-1ac51ea145d9.png)  
+![Picture8](https://user-images.githubusercontent.com/32559066/204581672-413c78a7-f226-4c2f-92d9-e991a2bce5c3.png)  
+
+
+From testing the app on various stroke patient images, the results are fairly accurate. The model has a difficult time ever detecting any abnormalities in patients’ jaws, but this was to be expected as there were not many examples in our training data that included extremely asymmetrical jaw shape. The model also had a difficult time sometimes with detecting StrokeEyes in patients wearing glasses, although sometimes it seemed to be fine (this could be another issue with the variety of the training data provided). Overall the model was very good at detecting eyes and mouth as separate and rarely had any cases with misplaced bounding boxes. There are however many false positives and the model will detect normal looking eyes and mouth as StrokeEyes and Mouth occasionally.  
+
+
+
+
+
+
+
 
 
